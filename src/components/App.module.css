@@ -1,0 +1,19 @@
+.App {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.App h3 {
+  font-size: 2rem;
+}
+.App section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.App img {
+  height: 200px;
+  width: 200px;
+  border: 2px solid;
+  object-fit: cover;
+}
